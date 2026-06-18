@@ -51,3 +51,4 @@ with gr.Blocks(title="Wellly: AI Wellness Plan Generator") as demo:
 if __name__ == "__main__":
     demo.launch()
 # recheck this
+# good enough
